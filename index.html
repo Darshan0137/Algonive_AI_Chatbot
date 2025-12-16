@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Simple AI Chatbot</title>
+<style>
+  body { font-family: Arial, sans-serif; background:#f3f3f3; display:flex; justify-content:center; padding:30px; }
+  .card { width:380px; background:#fff; border-radius:10px; border:2px solid #0078ff; display:flex; flex-direction:column; overflow:hidden; }
+  .chat { flex:1; padding:15px; display:flex; flex-direction:column; gap:10px; max-height:420px; overflow:auto; }
+  .msg { padding:8px; border-radius:8px; max-width:80%; }
+  .user { align-self:flex-end; background:#dcf8c6; }
+  .bot { align-self:flex-start; background:#e3e3e3; }
+  .input { display:flex; padding:10px; background:#0078ff; }
+  .input input { flex:1; padding:8px; border-radius:6px; border:none; }
+  .input button { margin-left:6px; padding:8px 12px; border-radius:6px; border:none; background:#fff; cursor:pointer; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div id="chat" class="chat"></div>
+    <div class="input">
+      <input id="text" placeholder="Type your message..." />
+      <button id="send">Send</button>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

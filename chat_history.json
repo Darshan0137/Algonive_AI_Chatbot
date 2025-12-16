@@ -1,0 +1,42 @@
+[
+  {
+    "time": "2025-11-21T15:59:03.337660",
+    "role": "user",
+    "text": "return policy"
+  },
+  {
+    "time": "2025-11-21T15:59:03.341913",
+    "role": "bot",
+    "text": "Our return policy allows returns within 7 days of delivery."
+  },
+  {
+    "time": "2025-11-21T15:59:25.475325",
+    "role": "user",
+    "text": "return policy"
+  },
+  {
+    "time": "2025-11-21T15:59:25.503010",
+    "role": "bot",
+    "text": "Our return policy allows returns within 7 days of delivery."
+  },
+  {
+    "time": "2025-11-21T15:59:46.063661",
+    "role": "user",
+    "text": "hello"
+  },
+  {
+    "time": "2025-11-21T15:59:46.083901",
+    "role": "bot",
+    "text": "Sorry, something went wrong while getting an AI response. (\n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n)"
+  },
+  {
+    "time": "2025-11-21T16:03:39.677952",
+    "role": "user",
+    "text": "hii"
+  },
+  {
+    "time": "2025-11-21T16:03:39.710797",
+    "role": "bot",
+    "text": "Sorry, something went wrong while getting an AI response. (\n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n)"
+  }
+]
